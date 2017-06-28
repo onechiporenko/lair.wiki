@@ -1,1 +1,0 @@
-[Reflexive Relations](https://github.com/onechiporenko/lair/wiki/Reflexive-relations)
