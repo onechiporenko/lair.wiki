@@ -1,1 +1,1 @@
-Welcome to the lair wiki!
+[Reflexive Relations](https://github.com/onechiporenko/lair/wiki/Reflexive-relations)
